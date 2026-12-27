@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>Don Contrafilo · Barbería</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#17191C">
+<meta name="description" content="Cortes, barba y navaja en Salta. Reservá tu turno por WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://grafipediasalta.github.io/tarjeta-don-contrafilo/">
+<meta property="og:title" content="Don Contrafilo · Barbería">
+<meta property="og:description" content="Cortes, barba y navaja en Salta. Reservá tu turno por WhatsApp.">
+<meta property="og:image" content="https://grafipediasalta.github.io/tarjeta-don-contrafilo/vista-previa.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Don Contrafilo, barbería en Salta: un corte degradé y el botón Reservá tu turno">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Anybody;src:url(f/anybody.woff2) format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(f/instrument.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{color-scheme:light;--graf:#17191C;--hueso:#F1EFEA;--ama:#F2B705;--azul:#2F6F8F;--gris:#55585C}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;background:var(--graf)}
+html.cut{overflow:hidden}
+body{margin:0;background:var(--graf) var(--pelo) center/720px;color:var(--graf);font:17px/1.5 "Instrument Sans",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+#card{position:relative;max-width:480px;margin:0 auto;background:var(--hueso);container-type:inline-size;overflow:hidden}
+h1,h2,h3,.n,.pr{font-family:Anybody,"Arial Black",sans-serif}
+h1,h2,h3,p{margin:0;text-wrap:pretty}
+h2{font-size:36px;line-height:1;font-weight:850;font-stretch:88%;letter-spacing:-.01em;text-wrap:balance}
+h3{font-size:22px;line-height:1.1;font-weight:800;font-stretch:92%}
+section{position:relative;padding:56px 20px}
+.sub{margin-top:10px;max-width:34em}
+img{display:block;max-width:100%;height:auto}
+[hidden]{display:none!important}
+a{color:inherit}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:11px 20px;border:0;border-radius:6px;background:var(--ama);color:var(--graf);font:700 17px/1.2 "Instrument Sans",system-ui,sans-serif;text-decoration:none;text-align:center;cursor:pointer;transition:transform .15s}
+.b:active{transform:scale(.97)}
+.b.d{background:var(--graf);color:var(--hueso)}
+.b.o{background:none;box-shadow:inset 0 0 0 2px currentColor;color:inherit}
+.b.w{width:100%}
+.b svg{width:22px;height:22px;flex:none}
+:focus-visible{outline:3px solid var(--azul);outline-offset:3px}
+.osc :focus-visible,.osc:focus-visible{outline-color:var(--ama)}
+.osc{background:var(--graf);color:var(--hueso)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&!location.hash)document.documentElement.classList.add('cut')</script>
+</head>
+<body>
+
+<style>
+#ap{display:none}
+.cut #ap{display:block;position:fixed;z-index:50;top:0;bottom:0;left:50%;width:min(100%,480px);margin-left:max(-50%,-240px);overflow:hidden;background:#101113;cursor:pointer;touch-action:manipulation}
+.cut #ap.l{background:none}
+#ap canvas{position:absolute;inset:0;width:100%;height:100%}
+#maq{position:absolute;left:0;top:0;max-width:none;will-change:transform;filter:drop-shadow(0 14px 16px rgba(0,0,0,.45))}
+#ap .m{position:absolute;left:0;top:0;max-width:none;opacity:0}
+#toca{position:absolute;left:0;right:0;top:34%;margin:0 auto;width:max-content;padding:14px 22px;border:0;border-radius:6px;background:var(--ama);color:var(--graf);font:700 19px/1.2 "Instrument Sans",system-ui,sans-serif;cursor:pointer;animation:late 1.3s ease-in-out infinite;transition:opacity .2s}
+@keyframes late{50%{transform:translateY(8px)}}
+#salta{position:absolute;right:12px;top:12px;min-height:44px;padding:8px 16px;border:0;border-radius:6px;background:var(--graf);color:var(--hueso);font:600 16px "Instrument Sans",system-ui,sans-serif;cursor:pointer}
+</style>
+<div id="ap" class="osc">
+  <canvas id="stub"></canvas><canvas id="pel"></canvas>
+  <img id="maq" src="img/maquina.webp" alt="" width="524" height="1486">
+  <button id="toca" type="button">Tocá para la primera pasada</button>
+  <button id="salta" type="button">Saltar</button>
+</div>
+
+<main id="card">
+
+<style>
+.por{padding:0;min-height:max(100svh,calc(138.7cqw + 302px));display:flex;flex-direction:column;justify-content:space-between}
+.por .top{padding:20px 20px 0;position:relative;z-index:1}
+#est{display:inline-flex;align-items:center;gap:9px;min-height:44px;font-weight:600;font-size:16px}
+#est i{width:12px;height:12px;border-radius:50%;background:#A33327;flex:none}
+#est.si i{background:#2E8B57}
+h1{margin-top:6px;font-weight:900;text-transform:uppercase;line-height:.8;margin-inline:-1px}
+h1 span{display:block;white-space:nowrap}
+h1 .a{font-size:26.8cqw;font-stretch:150%;margin-left:-.5cqw}
+h1 .z{font-size:19.1cqw;font-stretch:70%;margin-top:2.6cqw}
+.por .foto{position:absolute;left:0;bottom:110px;width:100%;mix-blend-mode:multiply;filter:brightness(1.075)}
+.por::after{content:"";position:absolute;left:0;right:0;bottom:0;height:270px;background:linear-gradient(transparent,var(--graf) 32%)}
+.por .pie{position:relative;z-index:1;padding:0 20px 74px;color:var(--hueso)}
+#baja{position:fixed;z-index:19;left:50%;bottom:10px;display:flex;align-items:center;gap:9px;min-height:48px;padding:6px 16px;border-radius:6px;background:var(--graf);color:var(--ama);font-weight:600;font-size:16px;white-space:nowrap;text-decoration:none;transform:translateX(-50%);transition:opacity .35s,visibility .35s}
+#baja svg{width:24px;height:24px;animation:baja 1.6s ease-in-out infinite}
+@keyframes baja{0%,100%{transform:translateY(-4px)}50%{transform:translateY(5px)}}
+.cut #baja,#baja.no{opacity:0;visibility:hidden}
+.por .pie p{font-size:20px;line-height:1.3;font-weight:600;margin-bottom:14px;max-width:17em}
+.acc{padding:0 20px 34px}
+.acc ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:2px 20px}
+.acc a,.acc button{display:flex;width:100%;align-items:center;gap:11px;min-height:56px;padding:6px 0;background:none;border:0;border-bottom:1px solid #45484d;color:var(--hueso);font:600 16px/1.2 "Instrument Sans",system-ui,sans-serif;text-align:left;text-decoration:none;cursor:pointer}
+.acc svg{width:22px;height:22px;flex:none;color:var(--ama)}
+.deg{display:block;width:100%;margin-bottom:-46px;background:var(--hueso);position:relative}
+.degw{background:var(--graf)}
+.degw .deg{-webkit-mask:linear-gradient(transparent,#000 22%);mask:linear-gradient(transparent,#000 22%)}
+.degw{background:linear-gradient(var(--graf) 40%,var(--hueso) 41%)}
+</style>
+<section class="por" aria-label="Portada">
+  <div class="top">
+    <div id="est" role="status"><i></i><span>Barbería en Salta</span></div>
+    <h1 aria-label="Don Contrafilo"><span class="a" aria-hidden="true">Don</span><span class="z" aria-hidden="true">Contrafilo</span></h1>
+  </div>
+  <img class="foto" src="img/corte1.webp" alt="Hombre de perfil con un degradé recién hecho y capa de barbero" width="800" height="1109">
+  <div class="pie osc" style="background:none">
+    <p>Barbería. Corte, barba y navaja, con turno y sin apuro.</p>
+    <a class="b w" data-wa="Hola, Don Contrafilo. Quiero reservar un turno." href="https://wa.me/5493873057680" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.400 18.900z"/></svg>Reservá tu turno</a>
+  </div>
+</section>
+<section class="acc osc" aria-label="Acciones rápidas">
+  <ul>
+    <li><a href="https://www.google.com/maps/search/?api=1&query=Plaza+9+de+Julio%2C+Salta%2C+Argentina" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.200 7-11.500A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.400"/></svg>Cómo llegar</a></li>
+    <li><a href="https://www.instagram.com/grafipediasalta/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="4.500"/><circle cx="12" cy="12" r="3.600"/><path d="M16.500 7.500h.01"/></svg>Instagram</a></li>
+    <li><button type="button" id="vcf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="8" r="3.600"/><path d="M3.500 20c.5-4 3-6 6.500-6 1.600 0 3 .4 4 1.200M18 14v6M15 17h6"/></svg>Guardar contacto</button></li>
+    <li><button type="button" id="sha"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4M8 7.500L12 4l4 3.500M5 13v6h14v-6"/></svg>Compartir tarjeta</button></li>
+  </ul>
+</section>
+<div class="degw"><img class="deg" src="img/degrade.webp" alt="" width="1100" height="602" loading="lazy"></div>
+
+<style>
+.ser ol{list-style:none;margin:30px 0 0;padding:0}
+.ser li{display:grid;grid-template-columns:112px 1fr;gap:18px;align-items:end;padding:20px 0;border-bottom:2px solid var(--graf)}
+.ser li:last-child{border:0}
+.pe{position:relative;filter:drop-shadow(0 5px 5px rgba(23,25,28,.22))}
+.pe .n{position:absolute;left:0;right:0;bottom:22.5px;text-align:center;font-size:42px;line-height:1;font-weight:900;font-stretch:115%}
+.nav0{height:150px}
+.nav0 img{position:absolute;height:150px;width:auto;max-width:none;left:0;bottom:0}
+.nav0 .n{right:auto;left:14px;bottom:26px}
+.ser .t{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.pr{font-weight:850;font-size:22px;font-stretch:80%;font-variant-numeric:tabular-nums}
+.ser p{font-size:16px;line-height:1.4;margin:5px 0 11px;color:#3b3e42}
+</style>
+<section class="ser" id="servicios">
+  <h2>Elegí tu número</h2>
+  <p class="sub">En la barbería cada peine tiene el suyo. Acá, cada servicio también.</p>
+  <ol id="lser"></ol>
+</section>
+
+<style>
+.cat{padding:44px 0 0}
+.cat h2,.cat .sub{margin-inline:20px;position:relative;z-index:1}
+.esc{position:relative;isolation:isolate;aspect-ratio:800/1109;margin-top:-14px;touch-action:pan-y;overflow:hidden}
+.esc>img:not(#maq2){position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#maq2{position:absolute;width:30%;left:35%;top:0;max-width:none;visibility:hidden;filter:drop-shadow(0 10px 12px rgba(0,0,0,.35))}
+.ctl{position:relative;z-index:1;background:var(--graf);color:var(--hueso);padding:0 20px 44px;margin-top:-23cqw}
+.ctl::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:44px;background:linear-gradient(transparent,var(--graf))}
+.ctl .fila{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.ctl .fila>div{flex:1}
+.ctl button.f{width:48px;height:48px;flex:none;border:0;border-radius:6px;background:var(--hueso);color:var(--graf);cursor:pointer;display:grid;place-items:center}
+.ctl button.f svg{width:24px;height:24px}
+.ctl h3{font-size:25px}
+.ctl p{margin:12px 0 18px;min-height:3em}
+.ctl .cu{font-size:16px;color:#c9c8c4;font-variant-numeric:tabular-nums}
+</style>
+<section class="cat" id="cortes">
+  <h2>Un cliente, cinco cortes</h2>
+  <p class="sub">Pasá de uno a otro y elegí el que va con vos.</p>
+  <div class="esc" id="esc">
+    <img src="img/corte1.webp" alt="" data-dup="1"><img src="img/corte2.webp" alt=""><img src="img/corte3.webp" alt=""><img src="img/corte4.webp" alt=""><img src="img/corte5.webp" alt="">
+    <img id="maq2" alt="">
+  </div>
+  <div class="ctl osc">
+    <div class="fila">
+      <div aria-live="polite"><span class="cu" id="ccu">Corte 1 de 5</span><h3 id="cno">Degradé bajo</h3></div>
+      <button class="f" id="ant" type="button" aria-label="Corte anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="f" id="sig" type="button" aria-label="Corte siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <p id="cde"></p>
+    <a class="b w" id="cwa" href="https://wa.me/5493873057680" target="_blank" rel="noopener">Quiero este corte</a>
+  </div>
+</section>
+
+<style>
+.pro{background:var(--ama);min-height:440px;padding-right:43%}
+.pro .q{position:absolute;right:-7%;top:34px;width:41%;transform:rotate(9deg);transform-origin:top;max-width:none;filter:drop-shadow(-10px 14px 12px rgba(90,60,0,.35))}
+.pro .pr{white-space:nowrap;font-size:54px;line-height:1;margin:18px 0 4px;font-stretch:78%}
+.pro s{font-weight:600}
+.pro .sub{margin:12px 0 20px}
+</style>
+<section class="pro" id="promo">
+  <img class="q" data-src="maq" alt="">
+  <p><b>Promo de enero</b></p>
+  <h2 style="margin-top:6px">Corte y barba entre semana</h2>
+  <div class="pr">$17.000</div>
+  <p><s>$20.000</s> de lista</p>
+  <p class="sub">De martes a jueves, hasta el jueves 28 de enero de 2027.</p>
+  <a class="b d" data-wa="Hola, Don Contrafilo. Quiero la promo de enero: corte y barba a $17.000, de martes a jueves." href="https://wa.me/5493873057680" target="_blank" rel="noopener">Quiero la promo</a>
+</section>
+
+<style>
+.eq fieldset{border:0;margin:24px 0 20px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.eq label{display:block;cursor:pointer;position:relative}
+.eq input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.eq img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%;border-radius:6px;background:var(--ama);transition:filter .25s}
+.eq fieldset:has(input:not(#b0):checked) img{filter:grayscale(1)}
+.eq fieldset:has(input:not(#b0):checked) input:checked~img{filter:none}
+.eq input:focus-visible~img{outline:3px solid var(--ama);outline-offset:3px}
+.eq b{display:flex;align-items:center;gap:7px;margin-top:9px;font-size:18px}
+.eq b::before{content:"";width:16px;height:16px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--hueso);flex:none}
+.eq input:checked~b::before{background:var(--ama);box-shadow:inset 0 0 0 2px var(--ama),inset 0 0 0 5px var(--graf)}
+.eq small{display:block;font-size:15px;line-height:1.3;color:#c9c8c4;margin-top:2px}
+.eq #cual{grid-column:1/-1;min-height:48px;display:flex;align-items:center;margin-top:6px}
+.eq #cual b{margin:0;font-size:17px}
+</style>
+<section class="eq osc" id="barberos">
+  <h2>¿Con quién te cortás?</h2>
+  <p class="sub">Tu elección se suma sola a los mensajes de reserva de esta tarjeta.</p>
+  <fieldset><legend hidden>Elegí barbero</legend>
+    <label><input type="radio" name="bar" id="b1" value="Beto"><img src="img/barb1.webp" alt="" loading="lazy"><b>Beto</b><small>Navaja y barba</small></label>
+    <label><input type="radio" name="bar" id="b2" value="Nacho"><img src="img/barb2.webp" alt="" loading="lazy"><b>Nacho</b><small>Degradés</small></label>
+    <label><input type="radio" name="bar" id="b3" value="Caro"><img src="img/barb3.webp" alt="" loading="lazy"><b>Caro</b><small>Capas y largos</small></label>
+    <label id="cual"><input type="radio" name="bar" id="b0" value="" checked><b>Me da igual, el primero que tenga lugar</b></label>
+  </fieldset>
+  <a class="b w" id="bwa" data-wa="Hola, Don Contrafilo. Quiero reservar un turno." href="https://wa.me/5493873057680" target="_blank" rel="noopener">Reservar turno</a>
+</section>
+
+<style>
+.res dl{margin:24px 0 30px}
+.res dt{font:800 21px/1.15 Anybody,sans-serif;font-stretch:92%}
+.res dd{margin:4px 0 18px}
+.ali{background:#fff;border-radius:6px;padding:20px}
+.ali strong{display:block;font:850 23px/1.15 Anybody,sans-serif;font-stretch:72%;margin:4px 0 14px;overflow-wrap:anywhere}
+.age{margin-top:44px}
+.age form{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.age label{font-weight:600;font-size:16px}
+.age .x{grid-column:1/-1}
+.age input,.age select{display:block;width:100%;height:50px;margin-top:5px;padding:0 12px;border:2px solid var(--graf);border-radius:6px;background:#fff;color:var(--graf);font:500 17px "Instrument Sans",system-ui,sans-serif;-webkit-appearance:none;appearance:none}
+.age select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2317191C' stroke-width='2'/%3E%3C/svg%3E") right 13px center/13px no-repeat;padding-right:36px}
+#amsg{font-weight:600}
+#amsg:empty{display:none}
+#amsg.e{color:#A33327}
+</style>
+<section class="res" id="reservar">
+  <h2>Cómo reservar</h2>
+  <dl>
+    <dt>Escribinos por WhatsApp</dt><dd>Con cualquier botón de esta tarjeta, el mensaje ya sale armado.</dd>
+    <dt>Dejá la seña</dt><dd>Son $5.000 por transferencia y se descuentan del servicio.</dd>
+    <dt>Vení cinco minutos antes</dt><dd>Pagás el resto en efectivo o por transferencia.</dd>
+  </dl>
+  <div class="ali"><span>Alias para la seña</span><strong id="ali">MUESTRA.DON.CONTRAFILO</strong><button class="b d w" type="button" id="cop">Copiar alias</button></div>
+
+  <div class="age" id="agendar">
+    <h2>¿Ya tenés turno? Agendalo</h2>
+    <p class="sub">Guardalo en tu calendario, con aviso el día anterior.</p>
+    <form id="fa">
+      <label>Día<input type="date" id="fd" required></label>
+      <label>Hora<input type="time" id="fh" step="300" required></label>
+      <label class="x">Servicio<select id="fs"></select></label>
+      <p class="x" id="amsg" role="status"></p>
+      <a class="b w x" id="gcal" href="#agendar" target="_blank" rel="noopener">Google Calendar</a>
+      <button class="b o w x" id="ics" type="button">iPhone u otro calendario (.ics)</button>
+    </form>
+  </div>
+</section>
+
+<style>
+.don{background:var(--azul);color:#fff;padding-top:0}
+.don .lo{width:calc(100% + 40px);max-width:none;margin:0 -20px 40px}
+.don :focus-visible{outline-color:#fff}
+.don ul{list-style:none;margin:20px 0 40px;padding:0}
+.don li{display:flex;justify-content:space-between;gap:12px;padding:10px 12px;margin:0 -12px;border-radius:6px;font-variant-numeric:tabular-nums}
+.don li.h{background:var(--hueso);color:var(--graf);font-weight:700}
+.don .sub{margin-bottom:18px}
+.don .il{font-size:15px;margin-top:14px}
+</style>
+<section class="don" id="horarios">
+  <img class="lo" src="img/local.webp" alt="Barbería con dos sillones azules frente a espejos y un estante con una franja amarilla" width="1000" height="667" loading="lazy">
+  <h2>Horarios</h2>
+  <ul id="lho"></ul>
+  <h2>Dónde estamos</h2>
+  <p class="sub">A metros de la plaza 9 de Julio, en el centro de Salta.</p>
+  <a class="b w" href="https://www.google.com/maps/search/?api=1&query=Plaza+9+de+Julio%2C+Salta%2C+Argentina" target="_blank" rel="noopener">Abrir en Google Maps</a>
+  <p class="il">Las fotos de esta tarjeta son ilustrativas.</p>
+</section>
+
+<style>
+.faq details{border-bottom:2px solid var(--graf)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:60px;padding:10px 0;font-weight:700;font-size:18px;line-height:1.25}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:600 30px/1 "Instrument Sans",sans-serif}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 30px 18px 0}
+.faq h2{margin-bottom:16px}
+.fin{padding:80px 20px 112px;color:var(--hueso);background:var(--graf) var(--pelo) center/cover;text-align:center}
+.fin::before{content:"";position:absolute;inset:0;background:rgba(16,17,19,.72)}
+.fin>*{position:relative}
+.fin .no{font:900 40px/.9 Anybody,sans-serif;font-stretch:76%;text-transform:uppercase}
+.fin p{margin-top:16px;font-size:16px}
+#flo{position:fixed;z-index:20;bottom:16px;left:50%;margin-left:min(calc(50vw - 16px),224px);transform:translate(-100%,90px);opacity:0;visibility:hidden;transition:transform .3s,opacity .3s,visibility .3s;box-shadow:0 0 0 2px var(--ama),0 5px 16px rgba(0,0,0,.35);background:var(--graf);color:var(--hueso)}
+#flo.v{transform:translate(-100%,0);opacity:1;visibility:visible}
+#to{position:fixed;z-index:60;left:50%;bottom:80px;transform:translate(-50%,20px);width:max-content;max-width:min(88vw,400px);padding:13px 18px;border-radius:6px;background:var(--graf);color:var(--hueso);box-shadow:0 0 0 2px var(--ama);font-weight:600;font-size:16px;opacity:0;pointer-events:none;transition:.25s}
+#to.v{opacity:1;transform:translate(-50%,0)}
+</style>
+<section class="faq" id="preguntas">
+  <h2>Antes de venir</h2>
+  <details><summary>¿Puedo ir sin turno?</summary><p>Sí, si hay un sillón libre. Con turno te aseguramos el lugar y el horario.</p></details>
+  <details><summary>¿Cada cuánto conviene repasar?</summary><p>Un degradé pide repaso cada dos o tres semanas. Un clásico, cada cuatro o cinco. Una melena en capas aguanta hasta dos meses.</p></details>
+  <details><summary>¿Y si llego tarde?</summary><p>Te esperamos diez minutos. Después reprogramamos y la seña te queda a favor.</p></details>
+  <details><summary>¿Cortan a chicos?</summary><p>Sí, desde los cuatro años y acompañados por un adulto. Avisanos al reservar.</p></details>
+</section>
+<footer class="fin osc" style="position:relative" id="fin">
+  <div class="no">Don<br>Contrafilo</div>
+  <p>Tarjeta diseñada por Grafipedia<br><a href="https://grafipediasalta.github.io" target="_blank" rel="noopener">grafipediasalta.github.io</a></p>
+  <p>Negocio y datos ficticios: muestra de tarjeta web.</p>
+</footer>
+</main>
+<a class="b osc" id="flo" data-wa="Hola, Don Contrafilo. Quiero reservar un turno." href="https://wa.me/5493873057680" target="_blank" rel="noopener">Reservar</a>
+<a id="baja" class="osc" href="#servicios">Deslizá para ver más<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M12 3v17M5 13l7 7 7-7"/></svg></a>
+<div id="to" role="status"></div>
+<div hidden id="mz"><img src="img/mechon2.webp" alt=""><img src="img/mechon8.webp" alt=""><img src="img/mechon13.webp" alt=""><img src="img/mechon16.webp" alt=""><img src="img/mechon17.webp" alt=""><img src="img/mechon3.webp" alt=""></div>
+<img hidden id="pelo" src="img/pelo.webp" alt="">
+
+<script>
+{
+const $=i=>document.getElementById(i),WA='5493873057680',root=document.documentElement;
+root.style.setProperty('--pelo',`url("${$('pelo').src}")`);
+$('maq2').src=$('maq').src;document.querySelectorAll('[data-src=maq]').forEach(e=>e.src=$('maq').src);
+
+/* Servicios */
+const SER=[
+ {n:0,t:'Afeitado a navaja',m:40,p:12000,d:'Toalla caliente, espuma y navaja.',i:'img/navaja.webp'},
+ {n:1,t:'Barba',m:25,p:9000,d:'Recorte, perfilado y aceite.',i:'img/peine1.webp'},
+ {n:2,t:'Corte',m:35,p:14000,d:'A tijera o máquina, con lavado.',i:'img/peine2.webp'},
+ {n:3,t:'Degradé',m:45,p:16000,d:'Bajo, medio o alto, con contornos.',i:'img/peine3.webp'},
+ {n:4,t:'Corte y barba',m:60,p:20000,d:'El servicio completo, en un solo turno.',i:'img/peine4.webp'}];
+const $$=n=>'$'+String(n).replace(/\B(?=(\d{3})+$)/g,'.');
+$('lser').innerHTML=SER.map(s=>`<li><div class="pe${s.n?'':' nav0'}"><img src="${s.i}" alt=""><span class="n">${s.n}</span></div><div><div class="t"><h3>${s.t}</h3><span class="pr">${$$(s.p)}</span></div><p>${s.d} ${s.m} min.</p><a class="b d" data-wa="Hola, Don Contrafilo. Quiero reservar: ${s.t} (${$$(s.p)})." href="#" target="_blank" rel="noopener" aria-label="Reservar ${s.t}">Reservar</a></div></li>`).join('');
+$('fs').innerHTML=SER.slice().reverse().map(s=>`<option value="${s.n}">${s.t} (${s.m} min)</option>`).join('');
+
+/* Mensajes de WhatsApp, con el barbero elegido */
+let bar='';
+const wa=()=>document.querySelectorAll('[data-wa]').forEach(a=>a.href=`https://wa.me/${WA}?text=${encodeURIComponent(a.dataset.wa+(bar?` Me gustaría con ${bar}.`:''))}`);
+document.querySelectorAll('[name=bar]').forEach(r=>r.addEventListener('change',()=>{bar=r.value;$('bwa').textContent=bar?`Reservar con ${bar}`:'Reservar turno';wa()}));
+
+/* Catálogo: cada cambio es una pasada de máquina */
+const COR=[
+ ['Degradé bajo','Costados que se pierden cerca de la oreja y textura arriba. Prolijo sin ser tan corto.'],
+ ['Crop texturizado','Flequillo corto y desparejo, costados cortos. Se peina con los dedos y un poco de cera mate.'],
+ ['Melena en capas','Largo hasta la nuca y capas con movimiento. Ideal si tu pelo es ondulado.'],
+ ['Corto con degradé','Todo bien corto, con contornos marcados. El que menos trabajo te da a la mañana.'],
+ ['Clásico con volumen','Peinado al costado, con barba completa y perfilada. Las canas suman.']];
+const fo=[...$('esc').querySelectorAll('img:not(#maq2)')],calma=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let c=0,an=null;
+const ficha=()=>{$('ccu').textContent=`Corte ${c+1} de 5`;$('cno').textContent=COR[c][0];$('cde').textContent=COR[c][1];$('cwa').dataset.wa=`Hola, Don Contrafilo. Quiero este corte: ${COR[c][0]} (n.º ${c+1} del catálogo).`;fo.forEach((f,i)=>f.alt=i===c?`Corte ${COR[i][0]}, visto de costado`:'');wa()};
+const quieto=()=>fo.forEach((f,i)=>{f.style.zIndex=i===c?1:0;f.style.clipPath='';f.style.visibility=i===c?'':'hidden'});
+const ir=d=>{
+  if(an){cancelAnimationFrame(an);an=null;quieto()}
+  const v=c;c=(c+d+5)%5;ficha();
+  if(calma)return quieto();
+  const n=fo[c],m=$('maq2'),H=$('esc').clientHeight,h=m.offsetHeight||H;
+  fo[v].style.zIndex=1;n.style.zIndex=2;n.style.visibility='';m.style.cssText='z-index:3;visibility:visible';
+  const t0=performance.now(),D=850,paso=t=>{
+    const k=Math.min(1,(t-t0)/D),y=H-(H+h)*k;
+    n.style.clipPath=`inset(${Math.max(0,y+h*.03)}px 0 0 0)`;
+    m.style.transform=`translate(${Math.sin(t/9)*1.2}px,${y}px)`;
+    if(k<1)an=requestAnimationFrame(paso);else{an=null;m.style.visibility='hidden';quieto()}};
+  n.style.clipPath='inset(100% 0 0 0)';an=requestAnimationFrame(paso)};
+$('ant').onclick=()=>ir(-1);$('sig').onclick=()=>ir(1);
+let tx=null;
+$('esc').addEventListener('pointerdown',e=>tx=e.clientX);
+addEventListener('pointerup',e=>{if(tx!==null&&Math.abs(e.clientX-tx)>40)ir(e.clientX<tx?1:-1);tx=null});
+$('esc').addEventListener('dragstart',e=>e.preventDefault());
+quieto();ficha();
+
+/* Horarios, en hora de Salta (UTC-3) */
+const DIA=['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'],S=[[10,13],[16,21]],HOR=[[],[],S,S,S,S,[[10,20]]];
+const hoy=()=>new Date(Date.now()-108e5);
+const estado=()=>{
+  const a=hoy(),d=a.getUTCDay(),h=a.getUTCHours()+a.getUTCMinutes()/60,ya=HOR[d].find(r=>h>=r[0]&&h<r[1]);let t;
+  if(ya)t=`Abierto ahora, hasta las ${ya[1]}`;
+  else for(let i=0;i<8;i++){const r=HOR[(d+i)%7].find(r=>i||r[0]>h);if(r){t=`Cerrado. Abre ${i===0?'hoy':i===1?'mañana':'el '+DIA[(d+i)%7].toLowerCase()} a las ${r[0]}`;break}}
+  $('est').className=ya?'si':'';$('est').lastElementChild.textContent=t;
+  $('lho').innerHTML=[1,2,3,4,5,6,0].map(i=>`<li${i===d?' class="h"':''}><span>${DIA[i]}${i===d?' (hoy)':''}</span><span>${HOR[i].map(r=>r.join(' a ')).join(' y ')||'Cerrado'}</span></li>`).join('')};
+estado();setInterval(estado,6e4);
+
+/* Avisos, copiar, contacto, compartir */
+let tt;const av=m=>{$('to').textContent=m;$('to').classList.add('v');clearTimeout(tt);tt=setTimeout(()=>$('to').classList.remove('v'),3800)};
+const copia=async(t,ok)=>{try{await navigator.clipboard.writeText(t);av(ok)}catch{av(t)}};
+const baja=(t,n,ti)=>{const u=URL.createObjectURL(new Blob([t],{type:ti})),a=document.createElement('a');a.href=u;a.download=n;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),9e3)};
+$('cop').onclick=()=>copia($('ali').textContent,'Alias copiado');
+$('vcf').onclick=()=>{baja('BEGIN:VCARD\r\nVERSION:3.0\r\nN:;Don Contrafilo;;;\r\nFN:Don Contrafilo · Barbería\r\nORG:Don Contrafilo\r\nTEL;TYPE=CELL:+5493873057680\r\nADR;TYPE=WORK:;;Centro;Salta;Salta;;Argentina\r\nNOTE:Contacto de muestra de Grafipedia\r\nEND:VCARD\r\n','Don Contrafilo.vcf','text/vcard');av('Contacto: +54 9 387 305-7680')};
+$('sha').onclick=async()=>{const u=location.href.split('#')[0];if(navigator.share)try{return await navigator.share({title:'Don Contrafilo · Barbería',text:'Reservá tu turno en Don Contrafilo',url:u})}catch(e){if(e.name==='AbortError')return}copia(u,'Link copiado')};
+
+/* Agendar el turno */
+const p2=n=>String(n).padStart(2,'0');
+{const a=hoy();$('fd').min=a.toISOString().slice(0,10)}
+const turno=()=>{
+  const d=$('fd').value,h=$('fh').value,m=$('amsg');m.className='x';m.textContent='';
+  const mal=t=>{m.className='x e';m.textContent=t;return null};
+  if(!d||!h)return mal('Completá el día y la hora de tu turno.');
+  if(d<$('fd').min)return mal('Ese día ya pasó.');
+  const s=SER[+$('fs').value],[Y,M,D]=d.split('-').map(Number),[hh,mm]=h.split(':').map(Number),w=new Date(Date.UTC(Y,M-1,D)).getUTCDay(),x=hh+mm/60;
+  if(!HOR[w].length)return mal(`Los ${DIA[w].toLowerCase()}${/s$/.test(DIA[w])?'':'s'} no abrimos.`);
+  if(!HOR[w].some(r=>x>=r[0]&&x+s.m/60<=r[1]+.001))return mal(`Ese día atendemos de ${HOR[w].map(r=>r.join(' a ')).join(' y de ')}, y este servicio lleva ${s.m} minutos.`);
+  const f=t=>{const z=new Date(t);return z.getUTCFullYear()+p2(z.getUTCMonth()+1)+p2(z.getUTCDate())+'T'+p2(z.getUTCHours())+p2(z.getUTCMinutes())+'00Z'},i=Date.UTC(Y,M-1,D,hh+3,mm);
+  return{i:f(i),f:f(i+s.m*6e4),t:`${s.t} en Don Contrafilo`,n:(bar?`Con ${bar}. `:'')+'Llegar cinco minutos antes. WhatsApp: +54 9 387 305-7680',l:'Plaza 9 de Julio, Salta, Argentina'}};
+$('gcal').addEventListener('click',e=>{const t=turno();if(!t)return e.preventDefault();e.currentTarget.href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(t.t)+'&dates='+t.i+'/'+t.f+'&details='+encodeURIComponent(t.n)+'&location='+encodeURIComponent(t.l)});
+$('ics').onclick=()=>{const t=turno();if(!t)return;const q=s=>s.replace(/([,;])/g,'\\$1');
+  baja(['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Grafipedia//Tarjeta web//ES','BEGIN:VEVENT','UID:'+t.i+'@don-contrafilo','DTSTAMP:'+t.i,'DTSTART:'+t.i,'DTEND:'+t.f,'SUMMARY:'+q(t.t),'DESCRIPTION:'+q(t.n),'LOCATION:'+q(t.l),'BEGIN:VALARM','TRIGGER:-P1D','ACTION:DISPLAY','DESCRIPTION:'+q('Mañana: '+t.t),'END:VALARM','END:VEVENT','END:VCALENDAR',''].join('\r\n'),'Turno Don Contrafilo.ics','text/calendar');$('amsg').textContent='Listo. Abrí el archivo para guardar el turno.'};
+$('fa').onsubmit=e=>e.preventDefault();
+
+/* Indicador para deslizar: visible solo arriba de todo, sin tapar el botón de reserva */
+{const b=$('baja'),u=()=>{b.classList.toggle('no',scrollY>12);const d=document.querySelector('.por').offsetHeight-innerHeight;b.style.bottom=(d>12&&d<190?200-d:10)+'px'};
+addEventListener('scroll',u,{passive:true});addEventListener('resize',u);u()}
+
+/* Botón flotante: solo donde no hay otro botón de reserva a la vista */
+{const v=new Set(),o=new IntersectionObserver(es=>{es.forEach(e=>v[e.isIntersecting?'add':'delete'](e.target));$('flo').classList.toggle('v',!v.size)},{rootMargin:'-78% 0px 0px 0px'});
+document.querySelectorAll('.por,.acc,.ser,.cat,.pro,.eq,.age,.fin').forEach(e=>o.observe(e))}
+
+/* Apertura: tres pasadas */
+const ap=$('ap');
+const fin=()=>{root.classList.remove('cut');ap.remove()};
+if(root.classList.contains('cut')){
+  const maq=$('maq'),img=$('pelo'),K=Math.min(2,devicePixelRatio||1),pel=$('pel'),stu=$('stub');
+  let W,H,x,s,mw,mh,lw,corre=false,fuera=false;
+  const EJE=.559,OR=[1,0,2];
+  const pone=(ca,y)=>maq.style.transform=`translate(${(ca+.5)*lw-EJE*mw+(corre?Math.sin(performance.now()/7)*1.3:0)}px,${y}px)`;
+  const arma=()=>{W=ap.clientWidth;H=ap.clientHeight;lw=W/3;mw=lw*1.28;mh=mw*1486/524;
+    [pel,stu].forEach(q=>{q.width=W*K;q.height=H*K});x=pel.getContext('2d');s=stu.getContext('2d');x.scale(K,K);s.scale(K,K);
+    const e=Math.max(W/img.naturalWidth,H/img.naturalHeight),iw=img.naturalWidth*e,ih=img.naturalHeight*e;
+    x.drawImage(img,(W-iw)/2,(H-ih)/2,iw,ih);maq.style.width=mw+'px';maq.style.height=mh+'px';pone(1,H*.5);ap.classList.add('l')};
+  const pelito=(g,a,b,l,w)=>{g.lineWidth=w;g.beginPath();g.moveTo(a,b);g.quadraticCurveTo(a+(Math.random()-.5)*5,b+l*.5,a+(Math.random()-.5)*9,b+l);g.stroke()};
+  const corta=(ca,y,ya)=>{const a=ca*lw,al=ya-y;if(al<=0)return;
+    x.globalCompositeOperation='destination-out';x.fillStyle=x.strokeStyle='#000';x.fillRect(a-1,y,lw+2,al+1);
+    for(let i=al/1.2;i>0;i--)for(const b of[a,a+lw])pelito(x,b+(Math.random()-.5)*15,y+Math.random()*al,12+Math.random()*22,.6+Math.random()*1.4);
+    s.strokeStyle='rgba(23,25,28,.4)';for(let i=al*lw/34;i>0;i--)pelito(s,a+Math.random()*lw,y+Math.random()*al,1.5+Math.random()*2.5,.6)};
+  const MZ=[...$('mz').children];
+  const cae=(ca,y,i)=>{const m=MZ[i%6].cloneNode(),g=.22+Math.random()*.2,X=ca*lw+Math.random()*lw*.7,r=Math.random()*360;m.className='m';m.style.width=W*g+'px';ap.insertBefore(m,maq);
+    m.animate([{transform:`translate(${X}px,${y}px) rotate(${r}deg)`,opacity:1},{transform:`translate(${X+(Math.random()-.5)*130}px,${H+60}px) rotate(${r+(Math.random()-.5)*300}deg)`,opacity:1}],{duration:700+Math.random()*600,easing:'cubic-bezier(.4,0,.9,.7)'}).onfinish=()=>m.remove()};
+  const va=()=>{if(corre||fuera)return;corre=true;$('toca').style.opacity=0;$('toca').style.animation='none';
+    try{navigator.vibrate&&navigator.vibrate([420,120,420,120,420])}catch{}
+    let n=0,t0=null,ya=H,y0=H*.5,cs=0,x0=false;
+    const D=[1000,1080,1080];
+    /* la primera pasada arranca donde está la máquina: lo de abajo se corta al tomar impulso */
+    let imp=true;
+    const f=t=>{if(fuera)return;t0??=t;let k=(t-t0)/(imp?420:D[n]);const ca=OR[n];
+      if(imp){const e=Math.min(1,k);pone(1,y0+(H-y0+10)*e*e);if(k>=1){imp=false;t0=t;ya=H}return requestAnimationFrame(f)}
+      k=Math.min(1,k);const y=H+10-(H+mh+30)*k,cy=Math.max(0,y+mh*.025);
+      pone(ca,y);corta(ca,cy,ya);if(cy<ya)ya=cy;
+      if(y>0&&y<H-cs*H/4-40){cae(ca,y,n*4+cs);cs++}
+      if(k<1)return requestAnimationFrame(f);
+      if(++n<3){t0=t;ya=H;cs=0;requestAnimationFrame(f)}
+      else{$('salta').style.display='none';stu.animate([{opacity:1},{opacity:0}],{duration:700,fill:'forwards'}).onfinish=fin}};
+    requestAnimationFrame(f)};
+  const ini=()=>{if(fuera)return;arma();ap.addEventListener('click',va);setTimeout(va,4500)};
+  $('salta').onclick=e=>{e.stopPropagation();fuera=true;ap.animate([{opacity:1},{opacity:0}],{duration:300}).onfinish=fin};
+  addEventListener('resize',()=>{if(W&&!corre&&!fuera)arma()});
+  img.decode().then(ini,fin);
+}else ap.remove();
+}
+</script>
+</body>
+</html>
